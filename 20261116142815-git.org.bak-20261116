@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       7a7322bf-afc7-4e2e-8e8b-d33081dffa35
+:END:
+#+title: Git
+
+~git commit -m "message"~
+~git pull~
+- ~git pull --rebase~ essentially "rebasing" remote commits to our local copy. 

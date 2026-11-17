@@ -1,0 +1,69 @@
+:PROPERTIES:
+:ID:       7a7322bf-afc7-4e2e-8e8b-d33081dffa35
+:END:
+#+title: Git
+
+* git pull diagrams
+** 1. Merge vs rebase (you have local commits X, Y; remote has a new commit C)
+Before the pull:
+#+begin_example
+A - B - C        (remote)
+     \
+      X - Y      (local)
+#+end_example
+
+~git pull --no-rebase~  -> merge; new merge commit P; X, Y unchanged
+#+begin_example
+A - B - C ----- P
+     \         /
+      X ----- Y
+#+end_example
+
+~git pull --rebase~  -> X, Y replayed after C as new commits X', Y'; no merge commit
+#+begin_example
+A - B - C - X' - Y'
+#+end_example
+
+** 2. --rebase vs --rebase=merges (you already made a local merge commit M)
+Before the pull:
+#+begin_example
+A - B - C            (remote)
+     \
+      X ------- M    (local)
+       \       /
+        F1 - F2
+#+end_example
+
+~git pull --rebase~  -> one straight line; merge commit M is gone
+#+begin_example
+A - B - C - X' - F1' - F2'
+#+end_example
+
+~git pull --rebase=merges~  -> still a rebase, but the merge commit is kept as M'
+#+begin_example
+A - B - C - X' ------- M'
+              \       /
+               F1' - F2'
+#+end_example
+
+** 3. Fast forward (you have no local commits; remote has new commits C, D)
+Before the pull:
+#+begin_example
+A - B            (local)
+A - B - C - D    (remote)
+#+end_example
+
+~git pull --ff~  or  ~git pull --ff-only~  -> branch pointer just moves to D; no new commit
+#+begin_example
+A - B - C - D    (local)
+#+end_example
+
+~git pull --no-ff~  -> always creates merge commit P, even though a fast forward was possible
+#+begin_example
+A - B --------- P    (local)
+     \         /
+      C ----- D
+#+end_example
+
+Note: if you do have local commits, a fast forward is not possible. Then ~--ff~
+falls back to a merge, and ~--ff-only~ stops with an error and changes nothing.
