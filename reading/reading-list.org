@@ -5,3 +5,17 @@
 #+filetags: :reading:
 
 # Reading Room rewrites this whole file when the reading list changes.
+
+* TODO A beginner's guide to Local AI with Inkling, Qwen, and Unsloth
+:PROPERTIES:
+:SAVED:    [2026-11-22 Sun 16:55]
+:AUTHOR:   GPU Partner
+:END:
+GPU Partner · 11 min read · [[https://read.rbabtista.dev/read/4f0ed76760ef/][Reading Room]] · [[https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth][original]]
+
+* TODO Advice for young researchers
+:PROPERTIES:
+:SAVED:    [2026-11-22 Sun 16:54]
+:AUTHOR:   Julian Togelius
+:END:
+Julian Togelius · 13 min read · [[https://read.rbabtista.dev/read/6b6feede5301/][Reading Room]] · [[http://togelius.blogspot.com/2026/11/advice-for-young-researchers.html][original]]
