@@ -6,6 +6,13 @@
 
 # Reading Room rewrites this whole file when the reading list changes.
 
+* TODO You can't afford to keep your SSH keys on disk | jola.dev
+:PROPERTIES:
+:SAVED:    [2026-11-23 Mon 11:29]
+:AUTHOR:   Johanna Larsson
+:END:
+Johanna Larsson · 5 min read · [[https://read.rbabtista.dev/read/51bc582a24f8/][Reading Room]] · [[https://jola.dev/posts/you-cant-afford-ssh-keys-disk][original]]
+
 * TODO A beginner's guide to Local AI with Inkling, Qwen, and Unsloth
 :PROPERTIES:
 :SAVED:    [2026-11-22 Sun 16:55]
