@@ -1,0 +1,208 @@
+:PROPERTIES:
+:ID:       66190909-8a50-436b-9596-498f357e0788
+:END:
+#+title: Passive sensing: which sensors are used, and how often
+
+Counted on 2026-12-02 from my Zotero library (Digital Phenotyping, Alcohol and lab collections), after adding nine papers that day. A sensor counts for a paper only when its methods say the data was collected. Methods passages were checked, not every supplement, so papers with long supplementary feature lists (Bae 2018, Wu 2023) may be undercounted.
+
+* Short answer
+- In the 25 studies that collected passive data in daily life: location/GPS 17, accelerometer 16, screen events 13, call logs 9, app usage 7.
+- The 17 platform papers support the same top two (accelerometer 13, location 13).
+- The reviews agree: accelerometer and GPS lead in every one that counts sensors (Trifan 2019, Cornet 2018, Choi 2024).
+
+* How often each sensor is used
+| Sensor | Studies (of 25) | Platforms (of 17) | Studies that used it |
+|---|---|---|---|
+| Location (GPS) | 17 | 13 | Bae 2018; Phan 2020; Wu 2023; Bae 2023; Langholm 2023; Langener 2024; Ringwald 2025; Huckins 2020; Wu 2021; Fritz 2022a; Fritz 2022b; Zhao 2024; Berger 2015; Wang 2014; Xu 2022; Saeb 2015; Stachl 2020 |
+| Accelerometer (phone or wrist) | 16 | 13 | Bae 2018; Phan 2020; Wu 2023; Bae 2023; Knol 2024; Didier 2024; Langholm 2023; Ringwald 2025; Huckins 2020; Wu 2021; Fritz 2022a; Fritz 2022b; Straczkiewicz 2023; Merikangas 2019; Zhao 2024; Wang 2014 |
+| Screen on/off, unlocks | 13 | 7 | Bae 2018; Phan 2020; Wu 2023; Bae 2023; Langholm 2023; Langener 2024; Ringwald 2025; Huckins 2020; Wu 2021; Lee 2023; Xu 2022; Saeb 2015; Stachl 2020 |
+| Call logs | 9 | 8 | Bae 2018; Wu 2023; Bae 2023; Langholm 2023; Langener 2024; Ringwald 2025; Wu 2021; Xu 2022; Stachl 2020 |
+| App usage | 7 | 4 | Phan 2020; Wu 2023; Bae 2023; Langholm 2023; Langener 2024; Wang 2014; Stachl 2020 |
+| Wi-Fi | 6 | 9 | Phan 2020; Wu 2023; Bae 2023; Langener 2024; Wu 2021; Wang 2014 |
+| Text message logs | 6 | 7 | Bae 2018; Wu 2023; Bae 2023; Langholm 2023; Wu 2021; Stachl 2020 |
+| Bluetooth | 5 | 8 | Phan 2020; Langener 2024; Wu 2021; Wang 2014; Xu 2022 |
+| Heart rate from a wearable (optical/PPG) | 5 | 5 | Wu 2021; Fritz 2022a; Fritz 2022b; Turakhia 2019; Bota 2024 |
+| Battery / power state | 4 | 6 | Phan 2020; Bae 2023; Ringwald 2025; Wu 2021 |
+| Ambient light | 4 | 5 | Langholm 2023; Langener 2024; Huckins 2020; Wang 2014 |
+| Activity type (phone's own classifier) | 4 | 3 | Bae 2018; Ringwald 2025; Huckins 2020; Wang 2014 |
+| Keyboard / typing | 3 | 4 | Bae 2018; Wu 2023; Knol 2024 |
+| Proximity | 3 | 2 | Phan 2020; Wu 2021; Wang 2014 |
+| Home air-quality beacon | 3 | 0 | Wu 2021; Fritz 2022a; Fritz 2022b |
+| Gyroscope | 2 | 8 | Bae 2018; Wu 2021 |
+| Step count | 2 | 5 | Wu 2021; Xu 2022 |
+| Transdermal alcohol | 2 | 0 | Fairbairn 2018; Didier 2024 |
+| Magnetometer | 1 | 7 | Wu 2021 |
+| Microphone / ambient sound | 1 | 4 | Wang 2014 |
+| Skin conductance (EDA) | 1 | 3 | Bota 2024 |
+| Skin temperature | 1 | 1 | Didier 2024 |
+| Wearable ECG | 0 | 3 | none |
+| Barometer | 0 | 2 | none |
+
+Reading notes:
+- Wu 2021, Fritz 2022a, Fritz 2022b and Zhao 2024 all use the UT1000 data set, so they are not four independent samples. Huckins 2020 uses the StudentLife app of Wang 2014.
+- Lee 2023 says 14 Android and 9 iOS sensors but names only screen on/off, so only that is counted.
+- Langholm 2023 is a single participant.
+- Stachl 2020 also logs music listening and photo counts (not in the table).
+- Not counted: Wyant 2024 collected location, call/text and sleep data, but its models use only the surveys.
+
+* Software or platform each study used
+| Study | Collection software | Devices besides the phone |
+|---|---|---|
+| Bae 2018 | AWARE | none |
+| Bae 2023 | AWARE (own build) | none |
+| Wu 2023 | AWARE; features by RAPIDS | none |
+| Xu 2022 (GLOBEM) | AWARE (own app); features by RAPIDS | Fitbit |
+| Wu 2021 (UT1000) | Beiwe | Fitbit; BEVO Beacon (home air quality) |
+| Fritz 2022a | Beiwe | Fitbit Inspire HR; BEVO Beacon |
+| Fritz 2022b | Beiwe | Fitbit Inspire HR; BEVO Beacon |
+| Zhao 2024 | Beiwe (reuses the UT1000 data) | none |
+| Wang 2014 | StudentLife app (built on BeWell) | none |
+| Huckins 2020 | StudentLife app | none |
+| Langholm 2023 | mindLAMP with Apple SensorKit | none |
+| Saeb 2015 | Purple Robot | none |
+| Stachl 2020 | PhoneStudy app | none |
+| Ringwald 2025 | EARS (Effortless Assessment Research System) | none |
+| Langener 2024 | Behapp (surveys by m-Path) | none |
+| Knol 2024 | BiAffect keyboard (iPhone) | none |
+| Berger 2015 | SmartMo | none |
+| Phan 2020 | the authors' own Android app (not named) | none |
+| Turakhia 2019 | Apple Heart Study app | Apple Watch |
+| Lee 2023 | not named | none |
+| Fairbairn 2018 | none (wearable only) | SCRAM ankle bracelet |
+| Didier 2024 | none (wearable only) | BACtrack Skyn wristband |
+| Merikangas 2019 | none (wearable only; surveys on a PDA) | Respironics wrist actigraph |
+| Bota 2024 | EmotiphAI platform | EmotiphAI bracelet |
+| Straczkiewicz 2023 | none (20 public data sets) | phones, watches and wearable accelerometers |
+
+** Counts: collection software
+| Software | Studies (of 25) | Studies |
+|---|---|---|
+| AWARE | 4 | Bae 2018; Bae 2023; Wu 2023; Xu 2022 |
+| Beiwe | 4 | Wu 2021; Fritz 2022a; Fritz 2022b; Zhao 2024 (all one data set, UT1000) |
+| StudentLife app | 2 | Wang 2014; Huckins 2020 |
+| mindLAMP | 1 | Langholm 2023 |
+| Purple Robot | 1 | Saeb 2015 |
+| PhoneStudy | 1 | Stachl 2020 |
+| EARS | 1 | Ringwald 2025 |
+| Behapp | 1 | Langener 2024 |
+| BiAffect | 1 | Knol 2024 |
+| SmartMo | 1 | Berger 2015 |
+| Apple Heart Study app | 1 | Turakhia 2019 |
+| EmotiphAI | 1 | Bota 2024 |
+| Own app, not named | 1 | Phan 2020 |
+| Not stated | 1 | Lee 2023 |
+| No phone software (wearable only, or public data) | 4 | Fairbairn 2018; Didier 2024; Merikangas 2019; Straczkiewicz 2023 |
+
+** Counts: supporting tools
+| Tool | Studies | Studies |
+|---|---|---|
+| RAPIDS (feature extraction) | 2 | Wu 2023; Xu 2022 |
+| Apple SensorKit | 1 | Langholm 2023 |
+| m-Path (surveys) | 1 | Langener 2024 |
+
+** Counts: devices besides the phone
+| Device | Studies | Studies |
+|---|---|---|
+| Fitbit | 4 | Xu 2022; Wu 2021; Fritz 2022a; Fritz 2022b |
+| BEVO Beacon (home air quality) | 3 | Wu 2021; Fritz 2022a; Fritz 2022b |
+| Apple Watch | 1 | Turakhia 2019 |
+| SCRAM ankle bracelet | 1 | Fairbairn 2018 |
+| BACtrack Skyn wristband | 1 | Didier 2024 |
+| Respironics wrist actigraph | 1 | Merikangas 2019 |
+| EmotiphAI bracelet | 1 | Bota 2024 |
+
+* What the reviews report (the wider field)
+- Trifan 2019 :: 118 papers. Accelerometer 67, GPS 48; battery and app usage 7.
+- Cornet 2018 :: 35 studies. Accelerometer 25, GPS 22, call logs 14, screen/device activity 11, text messages 11, light 10, microphone 9. Eleven studies used five or more sensors.
+- Choi 2024 :: my own count from its Table 4 (the copy in the library is the JMIR preprint, so the published table may differ): GPS 25, accelerometer 24, lock/unlock 18, call logs 14, microphone 11, light 10, SMS/email 10, Bluetooth 8, app usage 7, screen on/off 6, Wi-Fi 4, keyboard 2, gyroscope 2.
+- De Angel 2022 :: 51 studies on depression. 14 device types, 12 of them wrist-worn actigraphy devices, plus a pedometer and smartphones. Activity was measured in 19 studies (8 by phone, 11 by wearable).
+- Rohani 2018 :: 46 studies. The phone was the most common device (30 studies, 27 of them Android).
+- Mendes 2022 :: 31 sensing apps. Its examples of common pairings involve GPS, accelerometer, calls and text messages.
+
+* Platform papers and what they collect
+- Beiwe :: Torous 2016: GPS, accelerometer, calls, texts, screen, Wi-Fi, Bluetooth. Onnela 2021 adds gyroscope, magnetometer, proximity and power state.
+- AWARE :: Ferreira 2015: accelerometer, gyroscope, magnetometer, light, apps, Bluetooth, location, Wi-Fi, battery. Nishiyama 2020a (iOS): accelerometer, gyroscope, magnetometer, Wi-Fi, location, barometer, ambient noise, Bluetooth, activity, pedometer, proximity, screen, battery, calls. Nishiyama 2020b (iOS field test): accelerometer, location, pedometer. Van Berkel 2023 (AWARE-Light): apps, keyboard, calls, texts, location, light, screen. Doryab 2019 (feature extraction): 17 kinds, including barometer, audio, keyboard and Fitbit steps and sleep.
+- mindLAMP :: Vaidyam 2022: accelerometer, gyroscope, magnetometer, GPS, screen, calls, texts, Bluetooth, Wi-Fi.
+- HOPES :: Wang 2021: the Beiwe set plus magnetometer, pedometer, light, keyboard, and wearable heart rate and sleep.
+- RAPIDS :: Vega 2021: 13 phone sensors, Fitbit (heart rate, sleep, steps) and Empatica (accelerometer, heart rate, skin temperature, EDA, blood volume pulse).
+- ExtraSensory :: Vaizman 2018: accelerometer, gyroscope, magnetometer, location, audio, Wi-Fi.
+- AndWellness :: Hicks 2010: GPS and accelerometer, for activity inference.
+- TigerAware :: Morrison 2018: GPS.
+- MD2K :: Kumar 2017: wearable accelerometer, gyroscope, optical heart rate, ECG.
+- DBDP :: Bent 2021: wearable heart rate, EDA, ECG.
+- DEMONS :: Chow 2016: watch heart rate and skin conductance.
+- PsychLog :: Gaggioli 2013: wearable ECG and accelerometer.
+
+* Lab wearable papers (8, not in the counts)
+These test or clean wearable signals in controlled sessions.
+- PPG (7) :: Bent 2020; Sinichi 2025; Zhou 2023; Zhang 2015; Tanweer 2017; Pollreisz 2022; Liang 2018.
+- Accelerometer or motion unit (5) :: Zhou 2023; Chen 2025; Zhang 2015; Tanweer 2017; Pollreisz 2022.
+- ECG (4) :: Chen 2025 as the sensor; Bent 2020, Sinichi 2025 and Zhang 2015 as the reference.
+
+* Left out
+- Other reviews and overviews in the library (Harari 2023, Fulford 2025, Onnela 2016, Davis-Martin 2021, Klimek 2023, Saganowski 2023, Charlton 2022, Ghamari 2018).
+- Survey-only alcohol papers, clinical ECG and sleep-lab papers, the Müller GPS tutorial (simulated data).
+- Papers with no text in the index (for example Mahmud 2026, Cao 2021).
+
+* References
+** Studies
+- Bae 2018 :: Bae et al. Mobile phone sensors and supervised machine learning to identify alcohol use events in young adults. Addictive Behaviors 83. [[https://doi.org/10.1016/j.addbeh.2017.11.039][doi:10.1016/j.addbeh.2017.11.039]] · [[id:eadb1fda-5b76-4581-8552-f308b6c79e34][my note]]
+- Bae 2023 :: Bae et al. Leveraging mobile phone sensors, machine learning, and explainable AI to predict imminent same-day binge drinking. JMIR Formative Research 7. [[https://doi.org/10.2196/39862][doi:10.2196/39862]]
+- Berger 2015 :: Berger & Platzer. Field evaluation of the smartphone-based travel behaviour data collection app "SmartMo". Transportation Research Procedia 11. [[https://doi.org/10.1016/j.trpro.2015.12.023][doi:10.1016/j.trpro.2015.12.023]]
+- Bota 2024 :: Bota et al. A real-world dataset of group emotion experiences based on physiological data. Scientific Data 11. [[https://doi.org/10.1038/s41597-023-02905-6][doi:10.1038/s41597-023-02905-6]] · [[id:be0a1876-3d21-44f2-b313-a59b55a54f5f][my note]]
+- Didier 2024 :: Didier et al. Signal processing and machine learning with transdermal alcohol concentration. Experimental and Clinical Psychopharmacology 32. [[https://doi.org/10.1037/pha0000683][doi:10.1037/pha0000683]]
+- Fairbairn 2018 :: Fairbairn et al. A multimodal investigation of contextual effects on alcohol's emotional rewards. Journal of Abnormal Psychology 127. [[https://doi.org/10.1037/abn0000346][doi:10.1037/abn0000346]]
+- Fritz 2022a :: Fritz et al. Data fusion of mobile and environmental sensing devices to understand the effect of the indoor environment on sleep. Building and Environment 214. [[https://doi.org/10.1016/j.buildenv.2022.108835][doi:10.1016/j.buildenv.2022.108835]]
+- Fritz 2022b :: Fritz et al. Evaluating machine learning models to classify occupants' perceptions of their indoor environment and sleep quality. J. Air & Waste Management Association 72. [[https://doi.org/10.1080/10962247.2022.2105439][doi:10.1080/10962247.2022.2105439]]
+- Huckins 2020 :: Huckins et al. Mental health and behavior of college students during the early phases of the COVID-19 pandemic. JMIR 22. [[https://doi.org/10.2196/20185][doi:10.2196/20185]]
+- Knol 2024 :: Knol et al. Smartphone keyboard dynamics predict affect in suicidal ideation. npj Digital Medicine 7. [[https://doi.org/10.1038/s41746-024-01048-1][doi:10.1038/s41746-024-01048-1]] · [[id:b5ea95c3-3283-42bd-90a4-12734b348726][my note]]
+- Langener 2024 :: Langener et al. It's all about timing: exploring different temporal resolutions for analyzing digital-phenotyping data. AMPPS 7. [[https://doi.org/10.1177/25152459231202677][doi:10.1177/25152459231202677]]
+- Langholm 2023 :: Langholm et al. Exploring the potential of Apple SensorKit and digital phenotyping data as new digital biomarkers. Digital Biomarkers 7. [[https://doi.org/10.1159/000530698][doi:10.1159/000530698]] · [[id:7b84a217-0cc1-4f2a-83d7-74dbf5f25d40][my note]]
+- Lee 2023 :: Lee, Noh & Lee. Data processing pipeline of short-term depression detection with large-scale dataset. IEEE BigComp 2023. [[https://doi.org/10.1109/BigComp57234.2023.00095][doi:10.1109/BigComp57234.2023.00095]]
+- Merikangas 2019 :: Merikangas et al. Real-time mobile monitoring of the dynamic associations among motor activity, energy, mood, and sleep. JAMA Psychiatry 76. [[https://doi.org/10.1001/jamapsychiatry.2018.3546][doi:10.1001/jamapsychiatry.2018.3546]]
+- Phan 2020 :: Phan et al. Understanding heavy drinking at night through smartphone sensing and active human engagement. PervasiveHealth '20. [[https://doi.org/10.1145/3421937.3421992][doi:10.1145/3421937.3421992]] · [[id:65fd6708-4ab3-4013-b3ce-fd1e1e7a8277][my note]]
+- Ringwald 2025 :: Ringwald et al. Passive smartphone sensors for detecting psychopathology. JAMA Network Open 8. [[https://doi.org/10.1001/jamanetworkopen.2025.19047][doi:10.1001/jamanetworkopen.2025.19047]]
+- Saeb 2015 :: Saeb et al. Mobile phone sensor correlates of depressive symptom severity in daily-life behavior: an exploratory study. JMIR 17(7):e175. [[https://doi.org/10.2196/jmir.4273][doi:10.2196/jmir.4273]]
+- Stachl 2020 :: Stachl et al. Predicting personality from patterns of behavior collected with smartphones. PNAS 117(30). [[https://doi.org/10.1073/pnas.1920484117][doi:10.1073/pnas.1920484117]]
+- Straczkiewicz 2023 :: Straczkiewicz, Huang & Onnela. A "one-size-fits-most" walking recognition method for smartphones, smartwatches, and wearable accelerometers. npj Digital Medicine 6. [[https://doi.org/10.1038/s41746-022-00745-z][doi:10.1038/s41746-022-00745-z]]
+- Turakhia 2019 :: Turakhia et al. Rationale and design of a large-scale, app-based study to identify cardiac arrhythmias using a smartwatch (Apple Heart Study). American Heart Journal 207. [[https://doi.org/10.1016/j.ahj.2018.09.002][doi:10.1016/j.ahj.2018.09.002]]
+- Wang 2014 :: Wang et al. StudentLife: assessing mental health, academic performance and behavioral trends of college students using smartphones. UbiComp '14. [[https://doi.org/10.1145/2632048.2632054][doi:10.1145/2632048.2632054]]
+- Wu 2021 :: Wu et al. Multi-modal data collection for measuring health, behavior, and living environment of large-scale participant cohorts. GigaScience 10. [[https://doi.org/10.1093/gigascience/giab044][doi:10.1093/gigascience/giab044]]
+- Wu 2023 :: Wu et al. Smartphone sensor data estimate alcohol craving in a cohort of patients with alcohol-associated liver disease. Hepatology Communications 7. [[https://doi.org/10.1097/HC9.0000000000000329][doi:10.1097/HC9.0000000000000329]]
+- Xu 2022 :: Xu et al. GLOBEM dataset: multi-year datasets for longitudinal human behavior modeling generalization. NeurIPS 2022 Datasets and Benchmarks. [[https://arxiv.org/abs/2211.02733][arxiv.org/abs/2211.02733]]
+- Zhao 2024 :: Zhao, Shang & Trull. FENAP: foundation models for EMA-derived narrative analysis and prediction. J. Healthcare Informatics Research. [[https://doi.org/10.1007/s41666-024-00170-9][doi:10.1007/s41666-024-00170-9]]
+- Wyant 2024 (not counted) :: Wyant et al. Machine learning models for temporally precise lapse prediction in alcohol use disorder. J. Psychopathology and Clinical Science 133. [[https://doi.org/10.1037/abn0000901][doi:10.1037/abn0000901]]
+** Platforms and tools
+- Bent 2021 :: Bent et al. The digital biomarker discovery pipeline. J. Clinical and Translational Science 5. [[https://doi.org/10.1017/cts.2020.511][doi:10.1017/cts.2020.511]]
+- Chow 2016 :: Chow et al. DEMONS: an integrated framework for examining associations between physiology and self-reported affect. UbiComp '16 Adjunct. [[https://doi.org/10.1145/2968219.2968300][doi:10.1145/2968219.2968300]]
+- Doryab 2019 :: Doryab et al. Extraction of behavioral features from smartphone and wearable data. arXiv.
+- Ferreira 2015 :: Ferreira, Kostakos & Dey. AWARE: mobile context instrumentation framework. Frontiers in ICT 2. [[https://doi.org/10.3389/fict.2015.00006][doi:10.3389/fict.2015.00006]] · [[id:d48b41a9-a4c7-4ca6-9427-a1516dbcebb7][my note]]
+- Gaggioli 2013 :: Gaggioli et al. A mobile data collection platform for mental health research. Personal and Ubiquitous Computing 17. [[https://doi.org/10.1007/s00779-011-0465-2][doi:10.1007/s00779-011-0465-2]]
+- Hicks 2010 :: Hicks et al. AndWellness: an open mobile system for activity and experience sampling. Wireless Health 2010. [[https://doi.org/10.1145/1921081.1921087][doi:10.1145/1921081.1921087]]
+- Kumar 2017 :: Kumar et al. Center of Excellence for Mobile Sensor Data-to-Knowledge (MD2K). IEEE Pervasive Computing 16. [[https://doi.org/10.1109/MPRV.2017.29][doi:10.1109/MPRV.2017.29]]
+- Morrison 2018 :: Morrison et al. TigerAware: an innovative mobile survey and sensor data collection and analytics system. IEEE DSC 2018. [[https://doi.org/10.1109/DSC.2018.00025][doi:10.1109/DSC.2018.00025]]
+- Nishiyama 2020a :: Nishiyama et al. iOS crowd-sensing won't hurt a bit!: AWARE framework and sustainable study guideline for iOS platform. LNCS 12203. [[https://doi.org/10.1007/978-3-030-50344-4_17][doi:10.1007/978-3-030-50344-4_17]] · [[id:86502418-c25f-4fe1-ae0b-4588de9518af][my note]]
+- Nishiyama 2020b :: Nishiyama et al. Using iOS for inconspicuous data collection: a real-world assessment. UbiComp/ISWC '20 Adjunct. [[https://doi.org/10.1145/3410530.3414369][doi:10.1145/3410530.3414369]]
+- Onnela 2021 :: Onnela et al. Beiwe: a data collection platform for high-throughput digital phenotyping. J. Open Source Software 6. [[https://doi.org/10.21105/joss.03417][doi:10.21105/joss.03417]] · [[id:e1e767b0-39eb-499b-b56c-a2727ff86002][my note]]
+- Torous 2016 :: Torous et al. New tools for new research in psychiatry: a scalable and customizable platform to empower data driven smartphone research. JMIR Mental Health 3(2):e16. [[https://doi.org/10.2196/mental.5165][doi:10.2196/mental.5165]] · [[id:1067fc3b-b2f4-4dcb-a224-e6e7a537ffa5][my note]]
+- Vaidyam 2022 :: Vaidyam, Halamka & Torous. Enabling research and clinical use of patient-generated health data (the mindLAMP platform). JMIR mHealth and uHealth 10. [[https://doi.org/10.2196/30557][doi:10.2196/30557]]
+- Vaizman 2018 :: Vaizman et al. ExtraSensory App: data collection in-the-wild with rich user interface to self-report behavior. CHI 2018. [[https://doi.org/10.1145/3173574.3174128][doi:10.1145/3173574.3174128]]
+- Van Berkel 2023 :: Van Berkel et al. AWARE-Light: a smartphone tool for experience sampling and digital phenotyping. Personal and Ubiquitous Computing 27. [[https://doi.org/10.1007/s00779-022-01697-7][doi:10.1007/s00779-022-01697-7]]
+- Vega 2021 :: Vega et al. Reproducible Analysis Pipeline for Data Streams (RAPIDS). Frontiers in Digital Health 3. [[https://doi.org/10.3389/fdgth.2021.769823][doi:10.3389/fdgth.2021.769823]]
+- Wang 2021 :: Wang et al. HOPES: an integrative digital phenotyping platform for data collection, monitoring, and machine learning. JMIR 23. [[https://doi.org/10.2196/23984][doi:10.2196/23984]]
+** Lab wearable papers
+- Bent 2020 :: Bent et al. Investigating sources of inaccuracy in wearable optical heart rate sensors. npj Digital Medicine 3. [[https://doi.org/10.1038/s41746-020-0226-6][doi:10.1038/s41746-020-0226-6]]
+- Chen 2025 :: Chen et al. Starfish-inspired wearable bioelectronic systems for physiological signal monitoring during motion. Science Advances 11. [[https://doi.org/10.1126/sciadv.adv2406][doi:10.1126/sciadv.adv2406]]
+- Liang 2018 :: Liang et al. An optimal filter for short photoplethysmogram signals. Scientific Data 5. [[https://doi.org/10.1038/sdata.2018.76][doi:10.1038/sdata.2018.76]]
+- Pollreisz 2022 :: Pollreisz & TaheriNejad. Detection and removal of motion artifacts in PPG signals. Mobile Networks and Applications 27. [[https://doi.org/10.1007/s11036-019-01323-6][doi:10.1007/s11036-019-01323-6]]
+- Sinichi 2025 :: Sinichi, Gevonden & Krabbendam. Quality in question: assessing the accuracy of four heart rate wearables. Psychophysiology 62. [[https://doi.org/10.1111/psyp.70004][doi:10.1111/psyp.70004]] · [[id:14ee87a7-8c48-41f3-9114-98dfb5d1052f][my note]]
+- Tanweer 2017 :: Tanweer, Hasan & Kamboh. Motion artifact reduction from PPG signals during intense exercise using filtered X-LMS. IEEE ISCAS 2017. [[https://doi.org/10.1109/ISCAS.2017.8050418][doi:10.1109/ISCAS.2017.8050418]]
+- Zhang 2015 :: Zhang, Pi & Liu. TROIKA: a general framework for heart rate monitoring using wrist-type photoplethysmographic signals during intensive physical exercise. IEEE Trans. Biomedical Engineering 62. [[https://doi.org/10.1109/TBME.2014.2359372][doi:10.1109/TBME.2014.2359372]] · [[id:00a0fe21-758b-4a8d-9285-fde5cd6c86b8][my note]]
+- Zhou 2023 :: Zhou et al. One ring to rule them all: an open source smartring platform for finger motion analytics and healthcare applications. IoTDI '23. [[https://doi.org/10.1145/3576842.3582382][doi:10.1145/3576842.3582382]] · [[id:077e2d90-7d5c-41ff-a4da-0c474a54b3fd][my note]]
+** Reviews
+- Choi 2024 :: Choi, Ooi & Lottridge. Digital phenotyping for stress, anxiety, and mild depression: systematic literature review. JMIR mHealth and uHealth 12:e40689. [[https://doi.org/10.2196/40689][doi:10.2196/40689]]
+- Cornet 2018 :: Cornet & Holden. Systematic review of smartphone-based passive sensing for health and wellbeing. J. Biomedical Informatics 77. [[https://doi.org/10.1016/j.jbi.2017.12.008][doi:10.1016/j.jbi.2017.12.008]]
+- De Angel 2022 :: De Angel et al. Digital health tools for the passive monitoring of depression: a systematic review of methods. npj Digital Medicine 5:3. [[https://doi.org/10.1038/s41746-021-00548-8][doi:10.1038/s41746-021-00548-8]]
+- Mendes 2022 :: Mendes et al. Sensing apps and public data sets for digital phenotyping of mental health: systematic review. JMIR 24. [[https://doi.org/10.2196/28735][doi:10.2196/28735]]
+- Rohani 2018 :: Rohani et al. Correlations between objective behavioral features collected from mobile and wearable devices and depressive mood symptoms in patients with affective disorders: systematic review. JMIR mHealth and uHealth 6(8):e165. [[https://doi.org/10.2196/mhealth.9691][doi:10.2196/mhealth.9691]]
+- Trifan 2019 :: Trifan, Oliveira & Oliveira. Passive sensing of health outcomes through smartphones: systematic review of current solutions and possible limitations. JMIR mHealth and uHealth 7(8):e12649. [[https://doi.org/10.2196/12649][doi:10.2196/12649]]
