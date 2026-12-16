@@ -1,0 +1,15 @@
+:PROPERTIES:
+:ID:       3ffc826f-923c-54ec-93c8-9a1027ea3515
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#appendix
+:END:
+#+title: System design appendix
+#+filetags: :primer:
+
+You'll sometimes be asked to do 'back-of-the-envelope' estimates.  For example, you might need to determine how long it will take to generate 100 image thumbnails from disk or how much memory a data structure will take.  The *Powers of two table* and *Latency numbers every programmer should know* are handy references.
+
+→ [[id:91756fbd-1f24-53f2-b38d-3d23461dffd7][Powers of two table]]\\
+→ [[id:9d696017-70e9-57f9-8aba-777b564a0f48][Latency numbers every programmer should know]]\\
+→ [[id:d5bb83ea-875f-5779-8c90-f051c515fc97][Additional system design interview questions]]\\
+→ [[id:6a09f42b-3435-52f2-b1a5-7e48e47f8a43][Real world architectures]]\\
+→ [[id:ae8967e4-431e-5daa-9193-8f34cefb3c10][Company architectures]]\\
+→ [[id:ac215121-4a26-514b-80e7-a03894142490][Company engineering blogs]]

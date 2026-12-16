@@ -1,0 +1,24 @@
+:PROPERTIES:
+:ID:       c33173af-9d45-558f-bad5-de0a4405c40a
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#graph-database
+:END:
+#+title: Graph database
+#+filetags: :primer:
+
+[[file:images/fNcl65g.png]]
+
+/[[https://en.wikipedia.org/wiki/File:GraphDatabase_PropertyGraph.png][Source: Graph database]]/
+
+#+begin_quote
+Abstraction: graph
+#+end_quote
+
+In a graph database, each node is a record and each arc is a relationship between two nodes.  Graph databases are optimized to represent complex relationships with many foreign keys or many-to-many relationships.
+
+Graphs databases offer high performance for data models with complex relationships, such as a social network.  They are relatively new and are not yet widely-used; it might be more difficult to find development tools and resources.  Many graphs can only be accessed with [[Representational state transfer (REST)][REST APIs]].
+
+* Source(s) and further reading: graph
+
+- [[https://en.wikipedia.org/wiki/Graph_database][Graph database]]
+- [[https://neo4j.com/][Neo4j]]
+- [[https://blog.twitter.com/2010/introducing-flockdb][FlockDB]]

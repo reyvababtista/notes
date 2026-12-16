@@ -1,0 +1,27 @@
+:PROPERTIES:
+:ID:       95283a3a-84d5-5d7b-a69b-11e20ef52037
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#object-oriented-design-interview-questions-with-solutions
+:END:
+#+title: Object-oriented design interview questions with solutions
+#+filetags: :primer:
+
+#+begin_quote
+Common object-oriented design interview questions with sample discussions, code, and diagrams.
+
+Solutions linked to content in the ~solutions/~ folder.
+#+end_quote
+
+#+begin_quote
+*Note: This section is under development*
+#+end_quote
+
+| Question |   |
+|----------+---|
+| Design a hash map | [[id:d774ce62-09ba-556f-af13-7950f9e31a1b][Solution]] |
+| Design a least recently used cache | [[id:9aed3ef4-b5c3-524e-83d1-4545dfb28510][Solution]] |
+| Design a call center | [[id:ab6d486a-0a56-5984-bd64-1f0064ef5ddb][Solution]] |
+| Design a deck of cards | [[id:2f6f4f76-50fb-5aed-995c-5d337649f272][Solution]] |
+| Design a parking lot | [[id:874ea085-7441-5514-aad8-806f6b846875][Solution]] |
+| Design a chat server | [[id:fe4322f1-db2e-50d9-8adf-d96f6e974075][Solution]] |
+| Design a circular array | Contribute |
+| Add an object-oriented design question | Contribute |

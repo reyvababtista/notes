@@ -1,0 +1,17 @@
+:PROPERTIES:
+:ID:       7b502b6c-4d2c-5722-bcc6-95909a2bcab8
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#master-slave-replication
+:END:
+#+title: Master-slave replication
+#+filetags: :primer:
+
+The master serves reads and writes, replicating writes to one or more slaves, which serve only reads.  Slaves can also replicate to additional slaves in a tree-like fashion.  If the master goes offline, the system can continue to operate in read-only mode until a slave is promoted to a master or a new master is provisioned.
+
+[[file:images/C9ioGtn.png]]
+
+/[[http://www.slideshare.net/jboner/scalability-availability-stability-patterns/][Source: Scalability, availability, stability, patterns]]/
+
+* Disadvantage(s): master-slave replication
+
+- Additional logic is needed to promote a slave to a master.
+- See [[Master-master replication][Disadvantage(s): replication]] for points related to *both* master-slave and master-master.

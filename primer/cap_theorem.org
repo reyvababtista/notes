@@ -1,0 +1,28 @@
+:PROPERTIES:
+:ID:       c24d2c93-a604-5d24-8a96-d1baac4b56dc
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#cap-theorem
+:END:
+#+title: CAP theorem
+#+filetags: :primer:
+
+[[file:images/bgLMI2u.png]]
+
+/[[https://robertgreiner.com/cap-theorem-revisited][Source: CAP theorem revisited]]/
+
+In a distributed computer system, you can only support two of the following guarantees:
+
+- *Consistency* - Every read receives the most recent write or an error
+- *Availability* - Every request receives a response, without guarantee that it contains the most recent version of the information
+- *Partition Tolerance* - The system continues to operate despite arbitrary partitioning due to network failures
+
+/Networks aren't reliable, so you'll need to support partition tolerance.  You'll need to make a software tradeoff between consistency and availability./
+
+* CP - consistency and partition tolerance
+
+Waiting for a response from the partitioned node might result in a timeout error.  CP is a good choice if your business needs require atomic reads and writes.
+
+* AP - availability and partition tolerance
+
+Responses return the most readily available version of the data available on any node, which might not be the latest.  Writes might take some time to propagate when the partition is resolved.
+
+AP is a good choice if the business needs to allow for [[Consistency patterns][eventual consistency]] or when the system needs to continue working despite external errors.

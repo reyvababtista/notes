@@ -1,0 +1,44 @@
+:PROPERTIES:
+:ID:       6a09f42b-3435-52f2-b1a5-7e48e47f8a43
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#real-world-architectures
+:END:
+#+title: Real world architectures
+#+filetags: :primer:
+
+#+begin_quote
+Articles on how real world systems are designed.
+#+end_quote
+
+[[file:images/TcUo2fw.png]]
+
+/[[https://www.infoq.com/presentations/Twitter-Timeline-Scalability][Source: Twitter timelines at scale]]/
+
+*Don't focus on nitty gritty details for the following articles, instead:*
+
+- Identify shared principles, common technologies, and patterns within these articles
+- Study what problems are solved by each component, where it works, where it doesn't
+- Review the lessons learned
+
+| Type | System | Reference(s) |
+|------+--------+--------------|
+| Data processing | *MapReduce* - Distributed data processing from Google | [[http://static.googleusercontent.com/media/research.google.com/zh-CN/us/archive/mapreduce-osdi04.pdf][research.google.com]] |
+| Data processing | *Spark* - Distributed data processing from Databricks | [[http://www.slideshare.net/AGrishchenko/apache-spark-architecture][slideshare.net]] |
+| Data processing | *Storm* - Distributed data processing from Twitter | [[http://www.slideshare.net/previa/storm-16094009][slideshare.net]] |
+|   |   |   |
+| Data store | *Bigtable* - Distributed column-oriented database from Google | [[http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf][harvard.edu]] |
+| Data store | *HBase* - Open source implementation of Bigtable | [[http://www.slideshare.net/alexbaranau/intro-to-hbase][slideshare.net]] |
+| Data store | *Cassandra* - Distributed column-oriented database from Facebook | [[http://www.slideshare.net/planetcassandra/cassandra-introduction-features-30103666][slideshare.net]] |
+| Data store | *DynamoDB* - Document-oriented database from Amazon | [[http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/decandia07dynamo.pdf][harvard.edu]] |
+| Data store | *MongoDB* - Document-oriented database | [[http://www.slideshare.net/mdirolf/introduction-to-mongodb][slideshare.net]] |
+| Data store | *Spanner* - Globally-distributed database from Google | [[http://research.google.com/archive/spanner-osdi2012.pdf][research.google.com]] |
+| Data store | *Memcached* - Distributed memory caching system | [[http://www.slideshare.net/oemebamo/introduction-to-memcached][slideshare.net]] |
+| Data store | *Redis* - Distributed memory caching system with persistence and value types | [[http://www.slideshare.net/dvirsky/introduction-to-redis][slideshare.net]] |
+|   |   |   |
+| File system | *Google File System (GFS)* - Distributed file system | [[http://static.googleusercontent.com/media/research.google.com/zh-CN/us/archive/gfs-sosp2003.pdf][research.google.com]] |
+| File system | *Hadoop File System (HDFS)* - Open source implementation of GFS | [[http://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html][apache.org]] |
+|   |   |   |
+| Misc | *Chubby* - Lock service for loosely-coupled distributed systems from Google | [[http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en/us/archive/chubby-osdi06.pdf][research.google.com]] |
+| Misc | *Dapper* - Distributed systems tracing infrastructure | [[http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36356.pdf][research.google.com]] |
+| Misc | *Kafka* - Pub/sub message queue from LinkedIn | [[http://www.slideshare.net/mumrah/kafka-talk-tri-hug][slideshare.net]] |
+| Misc | *Zookeeper* - Centralized infrastructure and services enabling synchronization | [[http://www.slideshare.net/sauravhaloi/introduction-to-apache-zookeeper][slideshare.net]] |
+|   | Add an architecture | Contribute |

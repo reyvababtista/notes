@@ -1,0 +1,25 @@
+:PROPERTIES:
+:ID:       e5b66183-3c98-578e-9e71-3ba6a7330da7
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#document-store
+:END:
+#+title: Document store
+#+filetags: :primer:
+
+#+begin_quote
+Abstraction: key-value store with documents stored as values
+#+end_quote
+
+A document store is centered around documents (XML, JSON, binary, etc), where a document stores all information for a given object.  Document stores provide APIs or a query language to query based on the internal structure of the document itself.  /Note, many key-value stores include features for working with a value's metadata, blurring the lines between these two storage types./
+
+Based on the underlying implementation, documents are organized by collections, tags, metadata, or directories.  Although documents can be organized or grouped together, documents may have fields that are completely different from each other.
+
+Some document stores like [[https://www.mongodb.com/mongodb-architecture][MongoDB]] and [[https://blog.couchdb.org/2016/08/01/couchdb-2-0-architecture/][CouchDB]] also provide a SQL-like language to perform complex queries.  [[http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/decandia07dynamo.pdf][DynamoDB]] supports both key-values and documents.
+
+Document stores provide high flexibility and are often used for working with occasionally changing data.
+
+* Source(s) and further reading: document store
+
+- [[https://en.wikipedia.org/wiki/Document-oriented_database][Document-oriented database]]
+- [[https://www.mongodb.com/mongodb-architecture][MongoDB architecture]]
+- [[https://blog.couchdb.org/2016/08/01/couchdb-2-0-architecture/][CouchDB architecture]]
+- [[https://www.elastic.co/blog/found-elasticsearch-from-the-bottom-up][Elasticsearch architecture]]

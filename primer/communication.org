@@ -1,0 +1,17 @@
+:PROPERTIES:
+:ID:       e9f5c6ea-48ed-50ba-ab44-cb9c93582f60
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#communication
+:END:
+#+title: Communication
+#+filetags: :primer:
+
+[[file:images/5KeocQs.jpg]]
+
+/[[http://www.escotal.com/osilayer.html][Source: OSI 7 layer model]]/
+
+→ [[id:258b37fe-5084-58cb-8960-017d5cb0e899][Hypertext transfer protocol (HTTP)]]\\
+→ [[id:0b56a53d-7bd1-5c8d-bbee-d874d7b53851][Transmission control protocol (TCP)]]\\
+→ [[id:f1ebb8cb-77e9-5114-9058-1c24d8c79282][User datagram protocol (UDP)]]\\
+→ [[id:c690e0f1-d40f-5f28-bc7d-6574f717d2f9][Remote procedure call (RPC)]]\\
+→ [[id:682f9b79-6ada-5061-abb7-d8b344974f59][Representational state transfer (REST)]]\\
+→ [[id:78483425-3067-5e8f-b070-6f49dde6cbd6][RPC and REST calls comparison]]

@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID:       8f0f2156-024f-5c65-87e4-0a869eb85b54
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#refresh-ahead
+:END:
+#+title: Refresh-ahead
+#+filetags: :primer:
+
+[[file:images/kxtjqgE.png]]
+
+/[[http://www.slideshare.net/tmatyashovsky/from-cache-to-in-memory-data-grid-introduction-to-hazelcast][Source: From cache to in-memory data grid]]/
+
+You can configure the cache to automatically refresh any recently accessed cache entry prior to its expiration.
+
+Refresh-ahead can result in reduced latency vs read-through if the cache can accurately predict which items are likely to be needed in the future.
+
+* Disadvantage(s): refresh-ahead
+
+- Not accurately predicting which items are likely to be needed in the future can result in reduced performance than without refresh-ahead.

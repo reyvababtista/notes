@@ -1,0 +1,16 @@
+:PROPERTIES:
+:ID:       95411d69-411e-5684-8321-67f73f5b8bda
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#latency-vs-throughput
+:END:
+#+title: Latency vs throughput
+#+filetags: :primer:
+
+*Latency* is the time to perform some action or to produce some result.
+
+*Throughput* is the number of such actions or results per unit of time.
+
+Generally, you should aim for *maximal throughput* with *acceptable latency*.
+
+* Source(s) and further reading
+
+- [[https://community.cadence.com/cadence_blogs_8/b/fv/posts/understanding-latency-vs-throughput][Understanding latency vs throughput]]

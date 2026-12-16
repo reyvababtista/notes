@@ -1,0 +1,20 @@
+:PROPERTIES:
+:ID:       64056e2d-ffc1-54f3-a6fc-dd17c508863d
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#write-behind-write-back
+:END:
+#+title: Write-behind (write-back)
+#+filetags: :primer:
+
+[[file:images/rgSrvjG.png]]
+
+/[[http://www.slideshare.net/jboner/scalability-availability-stability-patterns/][Source: Scalability, availability, stability, patterns]]/
+
+In write-behind, the application does the following:
+
+- Add/update entry in cache
+- Asynchronously write entry to the data store, improving write performance
+
+* Disadvantage(s): write-behind
+
+- There could be data loss if the cache goes down prior to its contents hitting the data store.
+- It is more complex to implement write-behind than it is to implement cache-aside or write-through.

@@ -1,0 +1,21 @@
+:PROPERTIES:
+:ID:       278b3ba9-d643-5958-a37b-d386cc472985
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#security
+:END:
+#+title: Security
+#+filetags: :primer:
+
+This section could use some updates.  Consider contributing!
+
+Security is a broad topic.  Unless you have considerable experience, a security background, or are applying for a position that requires knowledge of security, you probably won't need to know more than the basics:
+
+- Encrypt in transit and at rest.
+- Sanitize all user inputs or any input parameters exposed to user to prevent [[https://en.wikipedia.org/wiki/Cross-site_scripting][XSS]] and [[https://en.wikipedia.org/wiki/SQL_injection][SQL injection]].
+- Use parameterized queries to prevent SQL injection.
+- Use the principle of [[https://en.wikipedia.org/wiki/Principle_of_least_privilege][least privilege]].
+
+* Source(s) and further reading
+
+- [[https://github.com/shieldfy/API-Security-Checklist][API security checklist]]
+- [[https://github.com/FallibleInc/security-guide-for-developers][Security guide for developers]]
+- [[https://www.owasp.org/index.php/OWASP_Top_Ten_Cheat_Sheet][OWASP top ten]]

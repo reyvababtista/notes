@@ -1,0 +1,23 @@
+:PROPERTIES:
+:ID:       7d408e5c-0526-5320-a260-8799464743bd
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#key-value-store
+:END:
+#+title: Key-value store
+#+filetags: :primer:
+
+#+begin_quote
+Abstraction: hash table
+#+end_quote
+
+A key-value store generally allows for O(1) reads and writes and is often backed by memory or SSD.  Data stores can maintain keys in [[https://en.wikipedia.org/wiki/Lexicographical_order][lexicographic order]], allowing efficient retrieval of key ranges.  Key-value stores can allow for storing of metadata with a value.
+
+Key-value stores provide high performance and are often used for simple data models or for rapidly-changing data, such as an in-memory cache layer.  Since they offer only a limited set of operations, complexity is shifted to the application layer if additional operations are needed.
+
+A key-value store is the basis for more complex systems such as a document store, and in some cases, a graph database.
+
+* Source(s) and further reading: key-value store
+
+- [[https://en.wikipedia.org/wiki/Key-value_database][Key-value database]]
+- [[http://stackoverflow.com/questions/4056093/what-are-the-disadvantages-of-using-a-key-value-table-over-nullable-columns-or][Disadvantages of key-value stores]]
+- [[http://qnimate.com/overview-of-redis-architecture/][Redis architecture]]
+- [[https://adayinthelifeof.nl/2011/02/06/memcache-internals/][Memcached architecture]]

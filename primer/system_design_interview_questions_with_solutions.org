@@ -1,0 +1,72 @@
+:PROPERTIES:
+:ID:       dcc13ec7-adda-5ffd-bbdb-cd0a2cd183f8
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#system-design-interview-questions-with-solutions
+:END:
+#+title: System design interview questions with solutions
+#+filetags: :primer:
+
+#+begin_quote
+Common system design interview questions with sample discussions, code, and diagrams.
+
+Solutions linked to content in the ~solutions/~ folder.
+#+end_quote
+
+| Question |   |
+|----------+---|
+| Design Pastebin.com (or Bit.ly) | [[id:1d695584-3c55-5582-bb36-600141b49302][Solution]] |
+| Design the Twitter timeline and search (or Facebook feed and search) | [[id:649257d8-927c-55fc-90a8-0c78e95b4cd1][Solution]] |
+| Design a web crawler | [[id:77a73fc8-d1b6-58b6-90d3-535274f61ecd][Solution]] |
+| Design Mint.com | [[id:d2608d0a-4b0f-52cd-b1ef-80d9aeae2ba6][Solution]] |
+| Design the data structures for a social network | [[id:78b275d2-b04d-5816-be94-e184d9346511][Solution]] |
+| Design a key-value store for a search engine | [[id:3680d64f-c009-5da4-97d7-a224cd8b6f8d][Solution]] |
+| Design Amazon's sales ranking by category feature | [[id:b0d8813e-062a-56b0-ba37-f95f685f3f87][Solution]] |
+| Design a system that scales to millions of users on AWS | [[id:56d1b4a0-8a41-5dd1-be12-f0265b52d9bd][Solution]] |
+| Add a system design question | Contribute |
+
+* Design Pastebin.com (or Bit.ly)
+
+[[id:1d695584-3c55-5582-bb36-600141b49302][View exercise and solution]]
+
+[[file:images/4edXG0T.png]]
+
+* Design the Twitter timeline and search (or Facebook feed and search)
+
+[[id:649257d8-927c-55fc-90a8-0c78e95b4cd1][View exercise and solution]]
+
+[[file:images/jrUBAF7.png]]
+
+* Design a web crawler
+
+[[id:77a73fc8-d1b6-58b6-90d3-535274f61ecd][View exercise and solution]]
+
+[[file:images/bWxPtQA.png]]
+
+* Design Mint.com
+
+[[id:d2608d0a-4b0f-52cd-b1ef-80d9aeae2ba6][View exercise and solution]]
+
+[[file:images/V5q57vU.png]]
+
+* Design the data structures for a social network
+
+[[id:78b275d2-b04d-5816-be94-e184d9346511][View exercise and solution]]
+
+[[file:images/cdCv5g7.png]]
+
+* Design a key-value store for a search engine
+
+[[id:3680d64f-c009-5da4-97d7-a224cd8b6f8d][View exercise and solution]]
+
+[[file:images/4j99mhe.png]]
+
+* Design Amazon's sales ranking by category feature
+
+[[id:b0d8813e-062a-56b0-ba37-f95f685f3f87][View exercise and solution]]
+
+[[file:images/MzExP06.png]]
+
+* Design a system that scales to millions of users on AWS
+
+[[id:56d1b4a0-8a41-5dd1-be12-f0265b52d9bd][View exercise and solution]]
+
+[[file:images/jj3A5N8.png]]

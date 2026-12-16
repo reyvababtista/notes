@@ -1,0 +1,70 @@
+:PROPERTIES:
+:ID:       ebd6c17a-695f-5cb9-91a5-67ed324cf903
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer
+:END:
+#+title: System Design Primer
+#+filetags: :primer:
+
+/From [[https://github.com/donnemartin/system-design-primer][the System Design Primer]] by Donne Martin and contributors ([[https://creativecommons.org/licenses/by/4.0/][CC BY 4.0]]), kept here by Reading Room./
+
+[[file:images/jj3A5N8.png]]
+
+* Motivation
+
+#+begin_quote
+Learn how to design large-scale systems.
+
+Prep for the system design interview.
+#+end_quote
+
+** Learn how to design large-scale systems
+
+Learning how to design scalable systems will help you become a better engineer.
+
+System design is a broad topic.  There are a *vast number of resources scattered throughout the web* on system design principles.
+
+This repo is an *organized collection* of resources to help you learn how to build systems at scale.
+
+** Learn from the open source community
+
+This is a continually updated, open source project.
+
+Contributions are welcome!
+
+** Prep for the system design interview
+
+In addition to coding interviews, system design is a *required component* of the *technical interview process* at many tech companies.
+
+*Practice common system design interview questions* and *compare* your results with *sample solutions*: discussions, code, and diagrams.
+
+Additional topics for interview prep:
+
+- [[id:e744772c-f9ec-5fe7-a2d5-bf5feb88b7be][Study guide]]
+- [[id:4c24e5bc-87e3-5f48-a73d-a15a12edc5bf][How to approach a system design interview question]]
+- [[id:dcc13ec7-adda-5ffd-bbdb-cd0a2cd183f8][System design interview questions, *with solutions*]]
+- [[id:95283a3a-84d5-5d7b-a69b-11e20ef52037][Object-oriented design interview questions, *with solutions*]]
+- [[Additional system design interview questions][Additional system design interview questions]]
+
+* Contents
+
+- [[id:e744772c-f9ec-5fe7-a2d5-bf5feb88b7be][System design study guide]]
+- [[id:4c24e5bc-87e3-5f48-a73d-a15a12edc5bf][How to approach a system design interview question]]
+- [[id:dcc13ec7-adda-5ffd-bbdb-cd0a2cd183f8][System design interview questions with solutions]]
+- [[id:95283a3a-84d5-5d7b-a69b-11e20ef52037][Object-oriented design interview questions with solutions]]
+- [[id:2d5aa5ff-19df-5772-a9b6-554db186717c][System design topics: start here]]
+- [[id:f9188e45-2a31-5311-b163-091d45377998][Performance vs scalability]]
+- [[id:95411d69-411e-5684-8321-67f73f5b8bda][Latency vs throughput]]
+- [[id:662f4019-6514-546e-97b5-988c0b31113e][Availability vs consistency]]
+- [[id:5cd69dee-9a31-594e-9b86-6a40d0ce2df8][Consistency patterns]]
+- [[id:5263065d-9360-55d8-bf3b-058dc004b76f][Availability patterns]]
+- [[id:88c07f70-1d9a-51ae-bc3f-54b7fb478da5][Domain name system]]
+- [[id:f40b4a9f-c74a-517f-b157-ffc5eed5d38d][Content delivery network]]
+- [[id:d42f8fad-a20f-5e6c-b6b4-1eed7de05b3b][Load balancer]]
+- [[id:8e29e57e-cc32-5edd-8a17-70813069f60d][Reverse proxy (web server)]]
+- [[id:5c8a62ee-981f-530f-8bb8-047948d34853][Application layer]]
+- [[id:76c5cb91-ca88-5749-bb6f-04c2a7179b77][Database]]
+- [[id:7c902d65-f021-5b2a-93a4-fd0800fdf9a1][Cache]]
+- [[id:25bb26c7-67af-559d-850a-2bca41d80906][Asynchronism]]
+- [[id:e9f5c6ea-48ed-50ba-ab44-cb9c93582f60][Communication]]
+- [[id:278b3ba9-d643-5958-a37b-d386cc472985][Security]]
+- [[id:3ffc826f-923c-54ec-93c8-9a1027ea3515][System design appendix]]

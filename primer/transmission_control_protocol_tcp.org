@@ -1,0 +1,26 @@
+:PROPERTIES:
+:ID:       0b56a53d-7bd1-5c8d-bbee-d874d7b53851
+:ROAM_REFS: https://github.com/donnemartin/system-design-primer#transmission-control-protocol-tcp
+:END:
+#+title: Transmission control protocol (TCP)
+#+filetags: :primer:
+
+[[file:images/JdAsdvG.jpg]]
+
+/[[http://www.wildbunny.co.uk/blog/2012/10/09/how-to-make-a-multi-player-game-part-1/][Source: How to make a multiplayer game]]/
+
+TCP is a connection-oriented protocol over an [[https://en.wikipedia.org/wiki/Internet_Protocol][IP network]].  Connection is established and terminated using a [[https://en.wikipedia.org/wiki/Handshaking][handshake]].  All packets sent are guaranteed to reach the destination in the original order and without corruption through:
+
+- Sequence numbers and [[https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Checksum_computation][checksum fields]] for each packet
+- [[https://en.wikipedia.org/wiki/Acknowledgement_(data_networks)][Acknowledgement]] packets and automatic retransmission
+
+If the sender does not receive a correct response, it will resend the packets.  If there are multiple timeouts, the connection is dropped.  TCP also implements [[https://en.wikipedia.org/wiki/Flow_control_(data)][flow control]] and [[https://en.wikipedia.org/wiki/Network_congestion#Congestion_control][congestion control]].  These guarantees cause delays and generally result in less efficient transmission than UDP.
+
+To ensure high throughput, web servers can keep a large number of TCP connections open, resulting in high memory usage.  It can be expensive to have a large number of open connections between web server threads and say, a [[https://memcached.org/][memcached]] server.  [[https://en.wikipedia.org/wiki/Connection_pool][Connection pooling]] can help in addition to switching to UDP where applicable.
+
+TCP is useful for applications that require high reliability but are less time critical.  Some examples include web servers, database info, SMTP, FTP, and SSH.
+
+Use TCP over UDP when:
+
+- You need all of the data to arrive intact
+- You want to automatically make a best estimate use of the network throughput
