@@ -6,6 +6,13 @@
 
 # Reading Room rewrites this whole file when the reading list changes.
 
+* TODO Why I Believe Anthropic Is Not Trustworthy
+:PROPERTIES:
+:SAVED:    [2026-12-18 Fri 13:33]
+:AUTHOR:   Mrinank Sharma
+:END:
+Mrinank Sharma · 12 min read · [[https://read.rbabtista.dev/read/87cedf3ae512/][Reading Room]] · [[https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy][original]]
+
 * TODO You can't afford to keep your SSH keys on disk | jola.dev
 :PROPERTIES:
 :SAVED:    [2026-11-23 Mon 11:29]
