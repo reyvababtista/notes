@@ -6,6 +6,13 @@
 
 # Reading Room rewrites this whole file when the reading list changes.
 
+* TODO Endometriosis: A Cancer-Like Phenomenon
+:PROPERTIES:
+:SAVED:    [2026-12-22 Tue 09:02]
+:AUTHOR:   Alvin Setiawan
+:END:
+Alvin Setiawan · 33 min read · [[https://read.rbabtista.dev/read/78cdae99956c/][Reading Room]] · [[https://www.intechopen.com/chapters/1241764][original]]
+
 * TODO Why I Believe Anthropic Is Not Trustworthy
 :PROPERTIES:
 :SAVED:    [2026-12-18 Fri 13:33]
